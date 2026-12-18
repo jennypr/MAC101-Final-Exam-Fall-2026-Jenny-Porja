@@ -1,13 +1,13 @@
 
-// Name: Jenny Porja
-// MAC101 Final Exam - Bubble Sort
+// Name: Jenny Porja Final Exam / Bubble Sort
+
 
 #include <iostream>
 using namespace std;
 
 int main()
 {
-    // Array of 100 numbers in random order
+    // I created my array since I didn' see one provided
     int numbers[100] = {
         45, 12, 78, 3, 91, 56, 23, 67, 89, 10,
         34, 72, 15, 99, 42, 8, 61, 27, 83, 50,
@@ -21,7 +21,7 @@ int main()
         57, 80, 24, 41, 73, 28, 65, 35, 71, 60
     };
 
-    // Bubble Sort
+    // bubble Sort
     for (int i = 0; i < 99; i++)
     {
         for (int j = 0; j < 99 - i; j++)
@@ -36,7 +36,7 @@ int main()
         }
     }
 
-    // Display sorted array
+    // show sorted array
     cout << "Sorted array: " << endl;
 
     for (int i = 0; i < 100; i++)
